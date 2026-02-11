@@ -1,0 +1,75 @@
+@import url('https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,500;1,500&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,800;1,800&display=swap');
+
+*{
+    font-family: 'Figtree', sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+body{
+    background-color: hsl(47, 88%, 63%) ;
+    cursor: pointer;
+}
+
+.blog__container{
+    height: 520px;
+    width: 350px;
+    background-color: hsl(0, 0%, 100%);
+    border-radius: 20px;
+    margin-top: 7rem;
+    margin-left: auto;
+    margin-right: auto;
+    box-shadow: 10px 10px;
+    outline: 1px solid black;
+}
+
+
+
+.image img{
+    width: 100%;
+    padding: 1rem;
+    border-radius: 30px;
+}
+
+.text{
+    text-align: left;
+    padding: 1rem;
+    line-height: 1.8;
+}
+
+.learn{
+    width: min-content ;
+    border-radius: 5px;
+    padding: 3px 8px;
+    font-weight: 800;
+    background-color: hsl(47, 88%, 63%);
+   
+    
+}
+
+.description{
+    Font-size: 16px;
+    color: gray;
+    line-height: 1.4;
+}
+
+.profile{
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    line-height: 5
+}
+
+.profile img{
+    width: 10%;
+}
+
+
+h2:hover{
+    color: hsl(47, 88%, 63%) ;
+    transition: 0.1s all ease-in-out ;
+}
+
